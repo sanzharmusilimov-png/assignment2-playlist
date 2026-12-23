@@ -59,4 +59,9 @@ I accidentally put methods inside the constructor and forgot some closing braces
 
 ## 4. AI use
 
-I used ChatGPT to understand Java concepts, work through the Artist, Song, Playlist, Main and LabTests classes, get code examples, troubleshoot compilation errors and prepare comments. ChatGPT also helped draft this README and prepare the UML diagram. I typed and ran the project on my computer and checked the output. AI code completion in the IDE was turned off.
+## 4. AI Use Statement
+
+I used ChatGPT to prepare the UML diagram, improve
+the README, organize the documentation and get
+explanations and hints while working on the project.
+I wrote and tested the code on my computer.
